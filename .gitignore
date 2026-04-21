@@ -1,0 +1,7 @@
+.venv/
+data/processed/
+checkpoints/
+*.pt
+*.ckpt
+__pycache__/
+.ipynb_checkpoints/

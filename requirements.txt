@@ -1,0 +1,18 @@
+torch>=2.6.0
+torchvision>=0.21.0
+transformers
+datasets
+pytorch-lightning
+torch-geometric; platform_system != 'Windows'
+networkx
+captum
+shap
+opencv-python
+pillow
+streamlit
+gradio
+matplotlib
+seaborn
+pandas
+tqdm
+notebook

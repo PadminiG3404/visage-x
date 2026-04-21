@@ -1,0 +1,6 @@
+hidden_dim: 256
+num_layers: 2
+batch_size: 32
+epochs: 30
+lr: 1e-3
+dropout: 0.2
